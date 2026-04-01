@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "fastapi[all]>=0.135.2",
+    "openpyxl>=3.1.5",
     "pymorphy3>=2.0.6",
     "uvicorn>=0.42.0",
 ]
