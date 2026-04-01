@@ -1,4 +1,5 @@
 from typing import AsyncIterator
+
 from fastapi import UploadFile
 
 CHUNK_SIZE = 64 * 1024

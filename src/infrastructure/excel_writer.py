@@ -1,13 +1,13 @@
 from openpyxl import Workbook
-from openpyxl.styles import Alignment, Font
 from openpyxl.cell import WriteOnlyCell
+from openpyxl.styles import Alignment, Font
 
 from src.domain.entities import FrequencyReport
 
 
 def write_report_to_xlsx(
-        report: FrequencyReport,
-        output_path: str,
+    report: FrequencyReport,
+    output_path: str,
 ) -> str:
     workbook = Workbook(write_only=True)
     worksheet = workbook.create_sheet("Частотный анализ")

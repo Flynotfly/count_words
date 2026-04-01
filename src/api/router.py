@@ -1,10 +1,9 @@
-from fastapi import APIRouter, UploadFile, File, HTTPException
+from fastapi import APIRouter, File, HTTPException, UploadFile
 
 from src.api.dependencies import report_semaphore
 from src.application.use_cases import build_frequency_report
-from src.infrastructure.lemmatizer import PymorphyLemmatizer
 from src.infrastructure.file_reader import iter_lines
-
+from src.infrastructure.lemmatizer import PymorphyLemmatizer
 
 router = APIRouter()
 
@@ -12,9 +11,7 @@ _lemmatizer = PymorphyLemmatizer()
 
 
 @router.post("/public/report/export")
-async def export_file(
-        file: UploadFile = File(...)
-):
+async def export_file(file: UploadFile = File(...)):
     if not file.filename:
         raise HTTPException(status_code=400, detail="Filename is required")
 
@@ -24,4 +21,3 @@ async def export_file(
             lemmatizer=_lemmatizer,
         )
     ...
-

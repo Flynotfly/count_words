@@ -30,9 +30,9 @@ class FrequencyReport:
     total_lines: int = 0
 
     def record_word(
-            self,
-            lemma: str,
-            line_index: int,
+        self,
+        lemma: str,
+        line_index: int,
     ) -> None:
         if lemma not in self.words:
             self.words[lemma] = WordFrequency(lemma=lemma)
