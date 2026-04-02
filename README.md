@@ -34,6 +34,12 @@ uv run uvicorn src.main:app --host 127.0.0.1 --port 8000
 4. Key: `file` (тип **File**) - выберите текстовый файл
 5. Send - Save Response - Save to a file
 
+### Health-check
+ 
+```
+GET http://127.0.0.1:8000/public/health
+```
+
 ## Генерация тестовых файлов
  
 ```bash
