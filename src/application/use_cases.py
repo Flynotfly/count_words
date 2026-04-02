@@ -1,7 +1,7 @@
 import re
 
-from src.infrastructure.lemmatizer import PymorphyLemmatizer
 from src.domain.entities import FrequencyReport
+from src.infrastructure.lemmatizer import PymorphyLemmatizer
 
 _WORD_RE = re.compile(r"[a-zA-Zа-яА-ЯёЁ]+")
 

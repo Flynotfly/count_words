@@ -1,8 +1,7 @@
-import tempfile
 import os
+import tempfile
 
 from fastapi import UploadFile
-
 
 CHUNK_SIZE = 64 * 1024
 
