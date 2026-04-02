@@ -16,6 +16,11 @@ from src.infrastructure.excel_writer import write_report_to_xlsx
 router = APIRouter()
 
 
+@router.get("/public/health")
+async def health():
+    return {"status": "ok"}
+
+
 @router.post("/public/report/export")
 async def export_file(file: UploadFile = File(...)):
     if not file.filename:
